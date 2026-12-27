@@ -4,6 +4,30 @@
 
 A collection of exercises, problem sets, and the final project from [CS50x 2021](https://cs50.harvard.edu/x/2021/). The repository records my progress through foundational computer science, programming, algorithms, and web development.
 
+## Example: image processing
+
+<p align="center">
+  <img src="docs/assets/filter-original.jpg" width="48%" alt="Original CS50 yard photograph in color">
+  <img src="docs/assets/filter-grayscale.jpg" width="48%" alt="Same photograph converted to grayscale by the C implementation">
+</p>
+
+Original course-provided sample (left), and actual grayscale output from the compiled C filter (right).
+
+```sh
+cd 4/pset/filter
+make
+./filter -g images/yard.bmp grayscale.bmp
+```
+
+The implementation averages the red, green and blue components of each pixel. A direct test of the project's `grayscale` function produced:
+
+```text
+Before: R=120 G=60 B=30
+After:  R=70 G=70 B=70
+```
+
+See [helpers.c](4/pset/filter/helpers.c) for the implementation; grayscale and horizontal reflection are implemented, while the blur and edge-detection functions are unfinished.
+
 ## Coursework
 
 | Section | Files |
